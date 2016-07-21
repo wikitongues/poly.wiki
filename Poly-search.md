@@ -4,7 +4,9 @@ The ideal state of search within the Poly app allows users to conduct searches w
 
 ##Contexts
 ###Global
-From everywhere outside an individual phrasebook, a user should be able to conduct a search on all of the data within Poly. For example, running a search from the dashboard, all of the documents and phrases on the store would be searched through for the corresponding result.
+From everywhere outside an individual phrasebook, a user should be able to conduct a search on all of the data within Poly. 
+
+For example, running a search from the dashboard, all of the documents and phrases on the store would be searched through for the corresponding result.
 
 ###Local
 From within a book, a search is constrained to the phrases within it. 
