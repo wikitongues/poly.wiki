@@ -11,7 +11,7 @@ The solution must be as close to financially free as possible, at least for now.
 * A user should be able to define documents to save locally, for use without access to the server. 
 
 #State of knowledge
-* [Heroku Elastic search client Bonsai](https://elements.heroku.com/addons/bonsai#pricing) has funky free tier
+* [Heroku Elasticsearch client Bonsai](https://elements.heroku.com/addons/bonsai#pricing) has funky free tier
 * [Elastic Cloud](https://elements.heroku.com/addons/foundelasticsearch#pricing) is very not free (~$800.00/Year)
 * [Pubnub](https://www.pubnub.com/) helps with realtime apps.
 * [AWS Cognito](https://aws.amazon.com/cognito/) for offline syncing. (Also look into Elastic Filesystem)
