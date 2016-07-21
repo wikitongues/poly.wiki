@@ -1,6 +1,6 @@
 #Desired behavior
 
-The ideal state of search within the Poly app allows users to conduct searches within two distinct contexts; Global, and local
+The ideal state of search within the Poly app allows users to conduct searches within two distinct contexts; `global, and local`
 
 ##Contexts
 ###Global
