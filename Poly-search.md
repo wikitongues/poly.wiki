@@ -11,4 +11,5 @@ From within a book, a search is constrained to the phrases within it.
 
 ##Modular search
 Poly should support complex search, with integrated filtering for available properties (such as source or target language presently).
+
 For example, the user should be able to search for a specific phrase in a specific language. "How do I say 'welcome' in Japanese?" would search for all `? - japanese` phrasebooks that have the string 'welcome'.
