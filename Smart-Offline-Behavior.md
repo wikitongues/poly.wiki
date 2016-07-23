@@ -26,4 +26,4 @@ The solution must be as close to financially free as possible, at least for now.
 | ---                          | ---       | ---    | ---    | ---         | ---              | ---        |
 | Bonsai                       | Yes       | 125 MB | 125 MB | 10K         | 10 K             | ?          |
 | Amazon Elasticsearch Service | Yes       | 1 GB   | 10 GB  | N/A         | N/A              | 12 months / $18 per month after |
-| Elastic Cloud                |           |        |        |             |                  |            |
+| Elastic Cloud | No ($67 per month) | 1 GB | 16 GB | N/A | N/A | N/A |
