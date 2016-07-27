@@ -18,3 +18,7 @@ It would be ideal to distinguish languages not by string name, but by language o
 |2|Português `[por]`|Inglês `[eng]`|
 |3|日本語 `[jpn]`|英語 `[eng]`|
 
+Searching the system for `[eng]` now produces all books who's language names match with the ISO `[eng]`, despite the language that the desired string is written in.
+
+
+
