@@ -6,3 +6,15 @@ The moment we stop to consider more involved uses of the Poly app, one core ques
 |1|English|Portuguese|
 |2|Português|Inglês|
 |3|日本語|英語|
+
+If searching the system for `English`, will only Book 1 be called?
+
+#Objective
+It would be ideal to distinguish languages not by string name, but by language object id, allowing for multiple string names per language (as is the case in reality). Using ISO 639-3 IDs, languages are able to be distinguished with some confidence. To repeat the earlier illustration in this context, take the same three books, this time with ISO codes:
+
+|ID|Source Language|Target Language|
+|---|---|---|
+|1|English `[eng]`|Portuguese `[por]`|
+|2|Português `[por]`|Inglês `[eng]`|
+|3|日本語 `[jpn]`|英語 `[eng]`|
+
