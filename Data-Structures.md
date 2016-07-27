@@ -22,4 +22,5 @@ It would be ideal to distinguish languages not by string name, but by language o
 
 Searching the system for `[eng]` now produces all books who's language names match with the ISO `[eng]`, despite the language that the desired string is written in.
 
-
+#Next step
+Define language object architecture, and it's interplay with Poly
