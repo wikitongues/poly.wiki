@@ -9,6 +9,8 @@ The moment we stop to consider more involved uses of the Poly app, one core ques
 
 If searching the system for `English`, will only Book 1 be called?
 
+Refer to the [Search](https://github.com/wikitongues/poly/wiki/Poly-Search) wiki for more information on search
+
 #Objective
 It would be ideal to distinguish languages not by string name, but by language object id, allowing for multiple string names per language (as is the case in reality). Using ISO 639-3 IDs, languages are able to be distinguished with some confidence. To repeat the earlier illustration in this context, take the same three books, this time with ISO codes:
 
