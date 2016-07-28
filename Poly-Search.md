@@ -17,15 +17,3 @@ Poly should support complex search, with integrated filtering for available prop
 For example, the user should be able to search for a specific phrase in a specific language. "How do I say 'welcome' in Japanese?" would search for all `? - japanese` phrasebooks that have the string 'welcome'.
 
 Refer to the [Data Structures](https://github.com/wikitongues/poly/wiki/Data-Structures) wiki for more information about language names 
-
-# Elasticsearch
-
-## Benefits
-
-## Cost Analysis
-
-| Provider                     | Free Tier | RAM    | Disk   | # documents | # daily requests | expiration |
-| ---                          | ---       | ---    | ---    | ---         | ---              | ---        |
-| Bonsai                       | Yes       | 125 MB | 125 MB | 10K         | 10 K             | ?          |
-| Amazon Elasticsearch Service | Yes       | 1 GB   | 10 GB  | N/A         | N/A              | 12 months / $18 per month after |
-| Elastic Cloud | No ($67 per month) | 1 GB | 16 GB | N/A | N/A | N/A |
