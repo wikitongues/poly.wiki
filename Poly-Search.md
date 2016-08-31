@@ -28,7 +28,7 @@ Refer to the [Data Structures](https://github.com/wikitongues/poly/wiki/Data-Str
 
 ## Poly schema
 From [Schema](https://github.com/wikitongues/poly/blob/master/db/schema.rb)
-
+```Ruby
   create_table "books", force: :cascade do |t|
     t.string   "title"
     t.datetime "created_at",      null: false
@@ -71,4 +71,4 @@ From [Schema](https://github.com/wikitongues/poly/blob/master/db/schema.rb)
   add_index "users", ["reset_password_token"], name: "index_users_on_reset_password_token", unique: true, using: :btree
   add_index "users", ["username"], name: "index_users_on_username", unique: true, using: :btree
 
-  add_foreign_key "books", "users"
+  add_foreign_key "books", "users"```
