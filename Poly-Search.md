@@ -19,9 +19,9 @@ For example, the user should be able to search for a specific phrase in a specif
 Refer to the [Data Structures](https://github.com/wikitongues/poly/wiki/Data-Structures) wiki for more information about language names 
 
 ##Example queries
-* Find all books in german (had german in source or target language)
-* Find all books between english and spanish (has english and spanish as source and target languages in either direction)
-* Find all books from english to spanish (source is english, target is spanish)
+* Find all books in german `(had german in source or target language)`
+* Find all books between english and spanish `(has english and spanish as source and target languages in either direction)`
+* Find all books from english to spanish `(source is english, target is spanish)`
 * Find all books by author
 * Find all books by date
-* How do you say 'welcome' in japanese (book has japanese, phrase has 'welcome')
+* How do you say 'welcome' in japanese `(book has japanese, phrase has 'welcome')`
