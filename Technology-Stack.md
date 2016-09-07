@@ -8,6 +8,11 @@
 * [Docker](https://www.docker.com/) for containerization.
 * [React Native](https://facebook.github.io/react-native/) and building a fully native app might be the best solution to providing robust offline support
 
+#Other Utilities
+Cross-browser testing
+* [IE only url screenshots](https://netrenderer.com/index.php)
+
+
 # Elasticsearch
 
 ## Benefits
