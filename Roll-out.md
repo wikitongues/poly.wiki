@@ -1,3 +1,7 @@
+Edit phrases
+* invert pair
+
+User authentication
 * unique username
 
 later
