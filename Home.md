@@ -1,3 +1,2 @@
 #Welcome to the Poly wiki!
-
-This wiki is used to store ideas. 
+![Poly](https://raw.githubusercontent.com/wikitongues/poly/master/repo/polyPoster.jpg)
