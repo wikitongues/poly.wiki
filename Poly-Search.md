@@ -28,6 +28,9 @@ Refer to the [Data Structures](https://github.com/wikitongues/poly/wiki/Data-Str
 
 ## Poly schema
 From [Schema](https://github.com/wikitongues/poly/blob/master/db/schema.rb)
+
+https://github.com/wikitongues/poly/blob/9ad44f40928e41795b92254f62668b6787094ff7/db/schema.rb#L1-L71
+
 ``` Ruby
 # encoding: UTF-8
 # This file is auto-generated from the current state of the database. Instead
