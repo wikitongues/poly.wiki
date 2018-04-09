@@ -1,4 +1,4 @@
-Follow us around the web!
+# Follow us around the web!
 
 |[Wikitongues.org](https://www.wikitongues.org)|[YouTube](https://www.youtube.com/wikitongues)|
 |-|-|
